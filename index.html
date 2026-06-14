@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Currículum Web</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+        <nav class="navbar">
+            <div class="logo">MiPerfil<span>.tech</span></div>
+            <ul class="nav-links">
+                <li><a href="#perfil">Sobre Mí</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <!-- El nuevo link a tu CV en el menú -->
+               <li><a href="#ver-cv" class="nav-cv">CV</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- MENÚ DE NAVEGACIÓN (Los 3 links requeridos) -->
+
+
+    <main>
+        <!-- SECCIÓN 1: PERFIL PERSONAL -->
+        <section id="perfil" class="hero-section">
+            <div class="hero-container">
+                <!-- Reemplaza 'perfil.jpg' por tu foto en la carpeta img -->
+                <img src="cara.png" alt="Foto de Perfil" class="profile-img">
+                <div class="hero-text">
+                    <h1>Hola, soy Felipe Igarzábal</h1>
+                    <p class="subtitle">Estudiante Técnico / Desarrollador Junior</p>
+                      <p class="description">
+                        Alumno de la ET N°35 apasionado por la informática y la programación. 
+                        Actualmente enfocado en aplicar los conocimientos técnicos del colegio 
+                        en el desarrollo de software, diseño de aplicaciones y soluciones digitales.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 2: HABILIDADES Y CAPACIDADES (Datos Profesionales) -->
+        <section id="habilidades" class="skills-section">
+            <h2>Habilidades y Capacidades</h2>
+            <div class="skills-container">
+                <div class="skills-box">
+                    <h3>Técnicas (Hard Skills)</h3>
+                    <ul>
+                        <li>HTML5 & CSS3 (Diseño Web)</li>
+                        <li>JavaScript (Lógica de programación)</li>
+                        <li>Control de Versiones (Git & GitHub)</li>
+                        <li>Base de Datos (SQL y Mongoose)</li>
+                    </ul>
+                </div>
+                <div class="skills-box">
+                    <h3>Personales (Soft Skills)</h3>
+                    <ul>
+                        <li>Resolución de Problemas</li>
+                        <li>Trabajo en Equipo</li>
+                        <li>Aprendizaje Rápido</li>
+                        <li>Responsabilidad</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 3: PORTAFOLIO DE TRABAJOS (Links e Imágenes) -->
+        <section id="proyectos" class="projects-section">
+            <h2>Mis Proyectos Relevantes</h2>
+            <div class="projects-grid">
+                
+                <!-- Tarjeta de Proyecto 1 -->
+                <div class="project-card">
+                    <!-- Reemplaza por una captura de tu proyecto -->
+                    <img src="app_mens.png" alt="Miniatura Proyecto 1" class="project-img">
+                    <div class="project-info">
+                        <h3>Aplicación de Informes Escolares</h3>
+                        <p>Diseño y desarrollo de un sistema de Informes institucionales para la Escuela Técnica N°35 para agilizar la comunicación y manejo de datos.</p>
+                        <a href="https://github.com/joaquinmuzzi/SIE" target="_blank" class="project-link">Ver Repositorio</a>
+                    </div>
+                </div>
+
+                <!-- Tarjeta de Proyecto 2 -->
+                <div class="project-card">
+                    <img src="dino_game.PNG" alt="Miniatura Proyecto 2" class="project-img">
+                    <div class="project-info">
+                        <h3>Juego de Dinosaurio</h3>
+                        <p>Un videojuego arcade interactivo inspirado en el clásico juego sin conexión de Google, pero adaptado con mecánicas y estilo propio. Actualmente se encuentra en desarrollo y optimización progresiva.</p>
+                        <a href="https://github.com/Felipeig2/Dino-Game" target="_blank" class="project-link">Ver Repositorio</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+    <section id="ver-cv" class="cv-section">
+            <div class="cv-container">
+                <h2>¿Querés ver mi perfil completo?</h2>
+                <p>Podés ver mi Currículum Vitae en formato tradicional diseñado en Canva para conocer más detalles sobre mi formación técnica y académica.</p>
+                <!-- Botón con el link directo a tu Canva -->
+                <a href="https://canva.link/xthfsql07irxznc" target="_blank" class="cv-btn">
+                    <span>📄</span> Ver CV en Canva
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Felipe - Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
